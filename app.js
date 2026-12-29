@@ -2,6 +2,9 @@
    임계점 (IMGYEJEOM) — Prototype Interactive Logic
    ========================================================================== */
 
+const ytThumbMax = (id) => `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+const ytThumbFallback = (id) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+
 const WORKS_DATA = [
   {
     id: "rainy-crosswalk",
@@ -14,29 +17,31 @@ const WORKS_DATA = [
     duration: "00:38",
     durationSec: 38,
     image: "assets/work-short-01.jpg",
+    youtubeId: "",
     layout: "is-vertical",
     hook: "말없이 건너지 못한 횡단보도, 우산을 접는 단 한 번의 동작으로 끝까지 붙든 숏츠.",
     goal: "단순 할인 광고가 아니라 2030 타깃이 자발적으로 저장·공유하는 밤의 감성 브랜딩 숏폼 제작.",
     turning: "초반 2초에 제품 노출을 배제하고 '초록불인데 건너지 않는 사람'이라는 질문을 던져, 마지막 5초에 반전 카피와 함께 브랜드가 자연스럽게 회수되도록 설계.",
-    credit: "9:16 Vertical · 38s · 연출 / 각본 / 촬영 / 색보정 · [프로토타입 샘플 데이터]",
+    credit: "9:16 Vertical · 38s · 연출 / 각본 / 촬영 / 색보정 · [샘플 슬롯]",
     inquiryType: "숏츠·릴스"
   },
   {
-    id: "silence-vessel",
+    id: "skyvalley-sunrise",
     category: "brand",
     catLabel: "AD · BRAND FILM",
-    title: "빛이 머무는 시간의 농도",
-    client: "샘플 프래그런스 브랜드 · 런칭 필름",
+    title: "스카이벨리 & 썬라이즈라군",
+    client: "골프 리조트 패키지 · 홍보영상",
     year: "2026",
-    ratio: "2.39:1",
-    duration: "01:24",
-    durationSec: 84,
-    image: "assets/work-brand-01.jpg",
+    ratio: "2.35:1",
+    duration: "02:39",
+    durationSec: 159,
+    image: ytThumbMax("IznAHz7ExaU"),
+    youtubeId: "IznAHz7ExaU",
     layout: "is-wide",
-    hook: "향기를 설명하지 않고, 어둠을 가르는 한 줄기 오후의 빛과 물의 파동으로 감각을 각인.",
-    goal: "신규 런칭 브랜드의 첫 인상을 '저렴한 신생'이 아닌 '시간이 축적된 오브제'로 포지셔닝.",
-    turning: "내레이션을 과감히 지우고 유리병을 스치는 빛의 각도가 바뀌는 42초 지점에 사운드의 침묵을 배치해, 시청자의 몰입이 다시 브랜드명으로 수렴하게 구성.",
-    credit: "2.39:1 Anamorphic · 84s · 디렉팅 / 촬영 / 사운드 디자인 · [프로토타입 샘플 데이터]",
+    hook: "실력의 문턱은 낮추고 가격 부담은 덜어낸 채—초보도 여행처럼 즐기는 라운딩의 여유.",
+    goal: "‘비싸고 어렵다’는 골프 여행의 진입장벽을 허물고, 합리적인 패키지로 편안한 휴식과 라운딩을 동시에 설득하는 홍보영상.",
+    turning: "스코어와 스펙을 나열하는 흔한 홍보 문법 대신, 처음 필드에 선 사람도 가볍게 빠져드는 풍경과 여행의 호흡에 시선을 맞춰 ‘나도 떠나고 싶다’는 감정의 임계점을 설계.",
+    credit: "2026 · 2.35:1 · 02:39 · 홍보영상 / 디렉팅 · IMGYEJEOM",
     inquiryType: "광고·브랜드 필름"
   },
   {
@@ -44,18 +49,18 @@ const WORKS_DATA = [
     category: "original",
     catLabel: "ORIGINAL",
     title: "의미부여",
-    client: "임계점 오리지널 · 예고편 (로컬 연동)",
+    client: "임계점 오리지널 · 단편",
     year: "2024",
-    ratio: "16:9",
+    ratio: "1.85:1",
     duration: "31:55",
     durationSec: 1915,
-    image: "assets/thumb-meaning.jpg",
-    videoSrc: "/videos/meaning.mov",
+    image: ytThumbMax("Cr-rk5e4vQo"),
+    youtubeId: "Cr-rk5e4vQo",
     layout: "is-third",
     hook: "무의미한 일상에 지쳐가던 현수가 가위에 눌린 밤, 자신을 누르는 ‘그녀’에게서 느낀 낯선 위로.",
     goal: "반복되는 무기력에 잠식된 인물이 가장 두려운 순간에 오히려 구원을 마주하는 역설적 감정을 담은 오리지널 단편.",
     turning: "공포로 시작된 가위눌림의 긴장이 꺾이는 찰나, ‘그녀’의 존재가 위협이 아닌 위로로 뒤집히는 감정적 임계점을 중심으로 연출.",
-    credit: "2024 · 본편 31m 55s · 예고편 로컬 재생 · IMGYEJEOM ORIGINAL",
+    credit: "2024 · 1.85:1 · 본편 31m 55s · IMGYEJEOM ORIGINAL",
     inquiryType: "오리지널·협업"
   },
   {
@@ -63,45 +68,47 @@ const WORKS_DATA = [
     category: "original",
     catLabel: "ORIGINAL",
     title: "방해받지 않으며",
-    client: "임계점 오리지널 · 예고편 (로컬 연동)",
+    client: "임계점 오리지널 · 단편",
     year: "2024",
-    ratio: "2.39:1",
+    ratio: "2.35:1",
     duration: "25:53",
     durationSec: 1553,
-    image: "assets/thumb-undisturbed.jpg",
-    videoSrc: "/videos/undisturbed.mov",
+    image: ytThumbMax("jFj2I_KXgh8"),
+    youtubeId: "jFj2I_KXgh8",
     layout: "is-third",
     hook: "과거의 아픔을 안고 새로운 시작을 꿈꾸는 여성이, 우연히 만난 한 남성과 함께 내면을 치유해 가는 여정.",
     goal: "상처를 극적으로 과장하기보다, 타인과의 조용한 마주침 속에서 진정한 자아를 회복해 가는 과정을 섬세하게 담아낸 오리지널 단편.",
     turning: "스스로를 닫아두던 주인공이 낯선 이의 시선 앞에서 처음으로 방어를 내려놓는 침묵의 순간을 서사의 전환점으로 설계.",
-    credit: "2024 · 본편 25m 53s · 예고편 로컬 재생 · IMGYEJEOM ORIGINAL",
+    credit: "2024 · 2.35:1 · 본편 25m 53s · IMGYEJEOM ORIGINAL",
     inquiryType: "오리지널·협업"
   },
   {
-    id: "stage-beam",
+    id: "mia",
     category: "original",
     catLabel: "ORIGINAL",
-    title: "영사가 시작되기 1초 전",
-    client: "임계점 오리지널 · 단편 03",
-    year: "2026",
+    title: "미아",
+    client: "임계점 오리지널 · 단편",
+    year: "2022",
     ratio: "2.39:1",
-    duration: "01:12",
-    durationSec: 72,
-    image: "assets/hero-cinema.jpg",
+    duration: "25:22",
+    durationSec: 1522,
+    image: ytThumbMax("0lKJIGOWjGg"),
+    youtubeId: "0lKJIGOWjGg",
     layout: "is-third",
-    hook: "어둠이 가장 깊어질 때, 하나의 빛이 시선을 뒤집는다.",
-    goal: "임계점 스튜디오의 정체성과 ‘서사 중심 영상 철학’을 단 한 편의 화면과 호흡으로 선언.",
-    turning: "완전한 암전과 무음 3초를 버틴 뒤, 영사기 셔터 소리와 함께 로고 중앙의 틈이 빛으로 갈라지며 첫 장면이 열리도록 구성.",
-    credit: "2.39:1 4K · 72s · IMGYEJEOM ORIGINAL · [프로토타입 샘플 데이터]",
+    hook: "보호 종료를 앞둔 서연, 태희를 만나면서 단단하다고 믿었던 믿음에 균열이 번진다.",
+    goal: "홀로서기 직전의 인물이 마주하는 불안과 세계의 흔들림을, 절제된 호흡과 시선으로 기록한 오리지널 단편.",
+    turning: "서연이 태희 앞에서 처음으로 자신의 확신을 의심하는 순간, 보호와 자립의 경계가 뒤집히는 정서적 임계점을 중심으로 서사를 구축.",
+    credit: "2022 · 2.39:1 · 본편 25m 22s · IMGYEJEOM ORIGINAL",
     inquiryType: "오리지널·협업"
   }
 ];
 
 const REEL_SEQUENCE = [
   { img: "assets/hero-cinema.jpg", caption: "SCENE 01 — 모든 시선이 멈추는 단 한 순간" },
-  { img: "assets/work-brand-01.jpg", caption: "SCENE 02 — 설명하지 않고, 빛으로 감각하게 하라" },
-  { img: "assets/work-short-01.jpg", caption: "SCENE 03 — 가장 짧은 9:16 화면에도 서사의 긴장감을" },
-  { img: "assets/work-original-01.jpg", caption: "SCENE 04 — 결국 남는 것은, 이야기의 밀도" }
+  { img: ytThumbMax("IznAHz7ExaU"), caption: "SCENE 02 — 스카이벨리 & 썬라이즈라군 (AD · 2026)" },
+  { img: ytThumbMax("Cr-rk5e4vQo"), caption: "SCENE 03 — 의미부여 (ORIGINAL · 2024)" },
+  { img: ytThumbMax("jFj2I_KXgh8"), caption: "SCENE 04 — 방해받지 않으며 (ORIGINAL · 2024)" },
+  { img: ytThumbMax("0lKJIGOWjGg"), caption: "SCENE 05 — 미아 (ORIGINAL · 2022)" }
 ];
 
 // Utility
@@ -205,11 +212,11 @@ const renderWorks = (filter = "all") => {
         <div class="work-overlay">
           <div class="work-badge-row mono">
             <span class="work-ratio-pill">${work.ratio}</span>
-            <span>${work.videoSrc ? "TRAILER" : "SAMPLE"}</span>
+            <span>${work.youtubeId ? "FILM" : (work.videoSrc ? "TRAILER" : "SAMPLE")}</span>
           </div>
           <div class="work-play-cue mono">
-            <span>${work.videoSrc ? "PLAY TRAILER" : "VIEW CASE"}</span>
-            <span>${work.videoSrc ? "▶" : "↗"}</span>
+            <span>${work.youtubeId || work.videoSrc ? "PLAY FILM" : "VIEW CASE"}</span>
+            <span>${work.youtubeId || work.videoSrc ? "▶" : "↗"}</span>
           </div>
         </div>
       </div>
@@ -225,6 +232,20 @@ const renderWorks = (filter = "all") => {
   `).join("");
 
   worksGrid.querySelectorAll(".work-card").forEach((card) => {
+    const work = activeList.find((w) => w.id === card.dataset.workId);
+    const img = card.querySelector(".work-thumb > img");
+    if (img && work && work.youtubeId) {
+      const swapFallback = () => {
+        if (!img.dataset.fallbackUsed) {
+          img.dataset.fallbackUsed = "1";
+          img.src = ytThumbFallback(work.youtubeId);
+        }
+      };
+      img.addEventListener("error", swapFallback);
+      img.addEventListener("load", () => {
+        if (img.naturalWidth <= 120) swapFallback();
+      });
+    }
     const open = () => openWorkModal(card.dataset.workId);
     card.addEventListener("click", open);
     card.addEventListener("keydown", (e) => {
@@ -249,6 +270,9 @@ renderWorks("all");
 
 // 6. Case Study Modal
 const workModal = document.getElementById("workModal");
+const modalYoutube = document.getElementById("modalYoutube");
+const modalYtLink = document.getElementById("modalYtLink");
+const modalTopLabel = document.getElementById("modalTopLabel");
 const modalVideo = document.getElementById("modalVideo");
 const modalImg = document.getElementById("modalImg");
 const modalRatio = document.getElementById("modalRatio");
@@ -275,8 +299,12 @@ let playElapsed = 0;
 
 const stopWorkPlayback = () => {
   if (playInterval) { clearInterval(playInterval); playInterval = null; }
-  modalStage.classList.remove("is-playing", "has-video");
+  modalStage.classList.remove("is-playing", "has-video", "has-youtube");
   modalPlayIcon.textContent = "▶";
+  modalYoutube.src = "";
+  modalYoutube.hidden = true;
+  modalYtLink.hidden = true;
+  modalYtLink.href = "#";
   modalVideo.pause();
   modalVideo.removeAttribute("src");
   modalVideo.load();
@@ -293,7 +321,20 @@ const populateModal = (index) => {
 
   modalStage.classList.toggle("is-vertical-preview", w.ratio === "9:16");
 
-  if (w.videoSrc) {
+  if (w.youtubeId) {
+    const params = new URLSearchParams({
+      rel: "0",
+      playsinline: "1",
+      autoplay: "1"
+    });
+    modalYoutube.src = `https://www.youtube-nocookie.com/embed/${w.youtubeId}?${params.toString()}`;
+    modalYoutube.title = w.title;
+    modalYoutube.hidden = false;
+    modalYtLink.href = `https://youtu.be/${w.youtubeId}`;
+    modalYtLink.hidden = false;
+    modalStage.classList.remove("is-empty");
+    modalStage.classList.add("has-youtube");
+  } else if (w.videoSrc) {
     modalImg.removeAttribute("src");
     modalImg.hidden = true;
     modalStage.classList.remove("is-empty");
@@ -314,6 +355,7 @@ const populateModal = (index) => {
     modalStage.classList.add("is-empty");
   }
   modalRatio.textContent = `${w.ratio} · 24 FPS`;
+  modalTopLabel.textContent = `${w.catLabel} · ${w.year}`;
   modalCat.textContent = `${w.catLabel} · ${w.year}`;
   modalTitle.textContent = w.title;
   modalClient.textContent = w.client;

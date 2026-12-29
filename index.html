@@ -104,7 +104,7 @@
           <button type="button" class="btn btn-primary" id="openReelBtn">
             <span class="btn-play" aria-hidden="true">▶</span>
             <span>SHOWREEL 보기</span>
-            <span class="btn-dur mono">01:12</span>
+            <span class="btn-dur mono">PREVIEW</span>
           </button>
           <a href="#contact" class="btn btn-ghost">
             <span>프로젝트 문의</span>
@@ -195,7 +195,7 @@
         </div>
 
         <p class="proto-note mono reveal">
-          * 현재 노출된 5개 작품은 구조와 분위기를 확인하기 위한 샘플 포트폴리오입니다. 실제 촬영본으로 교체해 바로 운영할 수 있습니다.
+          * 광고 1편 · 오리지널 3편은 실제 유튜브 영상이 연결되어 있습니다. 쇼츠 1편은 샘플 이미지 상태입니다.
         </p>
 
         <div class="works-grid" id="worksGrid">
@@ -446,9 +446,24 @@
   <div class="modal" id="workModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-backdrop" data-close-modal></div>
     <div class="modal-dialog">
-      <button type="button" class="modal-close mono" data-close-modal aria-label="닫기">CLOSE ×</button>
+      <div class="modal-topbar mono">
+        <span id="modalTopLabel">IMGYEJEOM ARCHIVE</span>
+        <div class="modal-topbar-actions">
+          <a id="modalYtLink" href="#" target="_blank" rel="noopener noreferrer" class="modal-yt-link" hidden>YOUTUBE ↗</a>
+          <button type="button" class="modal-close mono" data-close-modal aria-label="닫기">CLOSE ×</button>
+        </div>
+      </div>
 
       <div class="modal-stage">
+        <iframe
+          id="modalYoutube"
+          class="modal-youtube"
+          title="임계점 작품 영상"
+          allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          hidden
+        ></iframe>
         <video
           id="modalVideo"
           class="modal-video"
@@ -524,7 +539,7 @@
         <div class="reel-overlay">
           <div class="reel-top mono">
             <span class="rec-dot"></span>
-            <span>IMGYEJEOM 2026 SHOWREEL — PREVIEW SEQUENCE</span>
+            <span>IMGYEJEOM SHOWREEL — PREPARING (PREVIEW SEQUENCE)</span>
           </div>
           <div class="reel-center">
             <img src="assets/logo-mark.png" alt="임계점" class="reel-logo" />
@@ -540,7 +555,7 @@
         </div>
       </div>
       <p class="reel-note mono">
-        * 프로토타입에서는 쇼릴 시퀀스를 대표 스틸컷 몽타주로 미리 보여줍니다. 실제 MP4/Vimeo 임베드로 바로 연결됩니다.
+        * 쇼릴 본편은 준비 중입니다. 현재는 임계점 작품 썸네일 프리뷰 시퀀스로 미리 보여줍니다.
       </p>
     </div>
   </div>
