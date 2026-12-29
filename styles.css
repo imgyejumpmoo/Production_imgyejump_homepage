@@ -1855,3 +1855,6 @@ button {
     align-items: flex-start;
   }
 }
+.modal-stage.is-still .stage-play-btn,
+.modal-stage.is-still .stage-controls {
+  display: none !important;

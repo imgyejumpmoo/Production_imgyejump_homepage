@@ -1,5 +1,5 @@
 /* ==========================================================================
-   임계점 (IMGYEJEOM) — Prototype Interactive Logic
+   임계점 (IMGYEJUMP) — Prototype Interactive Logic
    ========================================================================== */
 
 const ytThumbMax = (id) => `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
@@ -10,19 +10,19 @@ const WORKS_DATA = [
     id: "rainy-crosswalk",
     category: "short",
     catLabel: "SHORT NARRATIVE",
-    title: "신호등이 바뀌기 전, 38초",
+    title: "제품 소개 계정 instagram",
     client: "샘플 브랜드 A · 세로형 숏폼",
     year: "2026",
     ratio: "9:16",
     duration: "00:38",
     durationSec: 38,
-    image: "assets/work-short-01.jpg",
+    image: "assets/Group_2.png",
     youtubeId: "",
     layout: "is-vertical",
     hook: "말없이 건너지 못한 횡단보도, 우산을 접는 단 한 번의 동작으로 끝까지 붙든 숏츠.",
-    goal: "단순 할인 광고가 아니라 2030 타깃이 자발적으로 저장·공유하는 밤의 감성 브랜딩 숏폼 제작.",
-    turning: "초반 2초에 제품 노출을 배제하고 '초록불인데 건너지 않는 사람'이라는 질문을 던져, 마지막 5초에 반전 카피와 함께 브랜드가 자연스럽게 회수되도록 설계.",
-    credit: "9:16 Vertical · 38s · 연출 / 각본 / 촬영 / 색보정 · [샘플 슬롯]",
+    goal: "단순 노출이 아닌 실제 구매 · 유입 전환을 목표로 한 타겟 맞춤형 SNS광고 제작.",
+    turning: "타겟층에 맞춰 제품 또는 서비스의 핵심 가치를 전달하고, 전환을 유도하도록 설계.",
+    credit: "9:16 Vertical · 기획 / 촬영 / 편집 / 업로드",
     inquiryType: "숏츠·릴스"
   },
   {
@@ -38,10 +38,10 @@ const WORKS_DATA = [
     image: ytThumbMax("IznAHz7ExaU"),
     youtubeId: "IznAHz7ExaU",
     layout: "is-wide",
-    hook: "실력의 문턱은 낮추고 가격 부담은 덜어낸 채—초보도 여행처럼 즐기는 라운딩의 여유.",
+    hook: "실력과 가격의 부담 없이 온전히 쉼에 집중하는 라운딩의 하루 스카이벨리&썬라이즈라군 골프 리조트.",
     goal: "‘비싸고 어렵다’는 골프 여행의 진입장벽을 허물고, 합리적인 패키지로 편안한 휴식과 라운딩을 동시에 설득하는 홍보영상.",
-    turning: "스코어와 스펙을 나열하는 흔한 홍보 문법 대신, 처음 필드에 선 사람도 가볍게 빠져드는 풍경과 여행의 호흡에 시선을 맞춰 ‘나도 떠나고 싶다’는 감정의 임계점을 설계.",
-    credit: "2026 · 2.35:1 · 02:39 · 홍보영상 / 디렉팅 · IMGYEJEOM",
+    turning: "처음 필드에 선 사람도 가볍게 빠져드는 풍경과 여행의 호흡에 시선을 맞춰 ‘나도 떠나고 싶다’는 감정을 표현.",
+    credit: "2026 · 2.35:1 · 02:39 · 홍보영상 / 총괄 · IMGYEJUMP",
     inquiryType: "광고·브랜드 필름"
   },
   {
@@ -58,9 +58,9 @@ const WORKS_DATA = [
     youtubeId: "Cr-rk5e4vQo",
     layout: "is-third",
     hook: "무의미한 일상에 지쳐가던 현수가 가위에 눌린 밤, 자신을 누르는 ‘그녀’에게서 느낀 낯선 위로.",
-    goal: "반복되는 무기력에 잠식된 인물이 가장 두려운 순간에 오히려 구원을 마주하는 역설적 감정을 담은 오리지널 단편.",
+    goal: "반복되는 무기력에 잠식된 인물이 가장 두려운 순간에 오히려 구원을 마주하는 역설적 감정을 담은 영화.",
     turning: "공포로 시작된 가위눌림의 긴장이 꺾이는 찰나, ‘그녀’의 존재가 위협이 아닌 위로로 뒤집히는 감정적 임계점을 중심으로 연출.",
-    credit: "2024 · 1.85:1 · 본편 31m 55s · IMGYEJEOM ORIGINAL",
+    credit: "2024 · 1.85:1 · 본편 31m 55s · 단편영화 / IMGYEJUMP ORIGINAL",
     inquiryType: "오리지널·협업"
   },
   {
@@ -76,10 +76,10 @@ const WORKS_DATA = [
     image: ytThumbMax("jFj2I_KXgh8"),
     youtubeId: "jFj2I_KXgh8",
     layout: "is-third",
-    hook: "과거의 아픔을 안고 새로운 시작을 꿈꾸는 여성이, 우연히 만난 한 남성과 함께 내면을 치유해 가는 여정.",
-    goal: "상처를 극적으로 과장하기보다, 타인과의 조용한 마주침 속에서 진정한 자아를 회복해 가는 과정을 섬세하게 담아낸 오리지널 단편.",
-    turning: "스스로를 닫아두던 주인공이 낯선 이의 시선 앞에서 처음으로 방어를 내려놓는 침묵의 순간을 서사의 전환점으로 설계.",
-    credit: "2024 · 2.35:1 · 본편 25m 53s · IMGYEJEOM ORIGINAL",
+    hook: "과거의 아픔을 안고 새로운 시작을 꿈꾸는 선우가, 대행업체 직원 동진과 함께 내면을 치유해 가는 여정.",
+    goal: "상처를 극적으로 과장하기보다, 타인과의 조용한 마주침 속에서 진정한 자아를 회복해 가는 과정을 섬세하게 담아낸 영화.",
+    turning: "스스로를 닫아두던 주인공이 낯선 이의 시선 앞에서 처음으로 방어를 내려놓는 침묵의 순간을 극적으로 그려낸다.",
+    credit: "2024 · 2.35:1 · 본편 25m 53s · 단편영화 / IMGYEJUMP ORIGINAL",
     inquiryType: "오리지널·협업"
   },
   {
@@ -96,9 +96,9 @@ const WORKS_DATA = [
     youtubeId: "0lKJIGOWjGg",
     layout: "is-third",
     hook: "보호 종료를 앞둔 서연, 태희를 만나면서 단단하다고 믿었던 믿음에 균열이 번진다.",
-    goal: "홀로서기 직전의 인물이 마주하는 불안과 세계의 흔들림을, 절제된 호흡과 시선으로 기록한 오리지널 단편.",
-    turning: "서연이 태희 앞에서 처음으로 자신의 확신을 의심하는 순간, 보호와 자립의 경계가 뒤집히는 정서적 임계점을 중심으로 서사를 구축.",
-    credit: "2022 · 2.39:1 · 본편 25m 22s · IMGYEJEOM ORIGINAL",
+    goal: "홀로서기 직전의 인물이 마주하는 불안과 세계의 흔들림을, 절제된 호흡과 시선으로 기록한 영화.",
+    turning: "서연이 태희 앞에서 처음으로 자신의 확신을 의심하는 순간, 보호와 자립의 경계가 뒤집히는 정서를 중심으로 서사를 구축.",
+    credit: "2022 · 2.39:1 · 본편 25m 22s · 단편영화 / 조명 · 이정무",
     inquiryType: "오리지널·협업"
   }
 ];
@@ -211,8 +211,8 @@ const renderWorks = (filter = "all") => {
         }
         <div class="work-overlay">
           <div class="work-badge-row mono">
-            <span class="work-ratio-pill">${work.ratio}</span>
-            <span>${work.youtubeId ? "FILM" : (work.videoSrc ? "TRAILER" : "SAMPLE")}</span>
+            ${work.category === "short" ? "" : `<span class="work-ratio-pill">${work.ratio}</span>`}
+            ${work.category === "short" ? "" : `<span>${work.youtubeId ? "FILM" : (work.videoSrc ? "TRAILER" : "SAMPLE")}</span>`}
           </div>
           <div class="work-play-cue mono">
             <span>${work.youtubeId || work.videoSrc ? "PLAY FILM" : "VIEW CASE"}</span>
@@ -226,7 +226,7 @@ const renderWorks = (filter = "all") => {
           <h3 class="work-title">${work.title}</h3>
           <p class="work-hook">${work.hook}</p>
         </div>
-        <span class="work-dur mono">${work.duration}</span>
+        ${work.category === "short" ? "" : `<span class="work-dur mono">${work.duration}</span>`}
       </div>
     </article>
   `).join("");
@@ -354,7 +354,16 @@ const populateModal = (index) => {
     modalImg.hidden = true;
     modalStage.classList.add("is-empty");
   }
-  modalRatio.textContent = `${w.ratio} · 24 FPS`;
+  const isStill = w.id === "rainy-crosswalk";
+
+modalStage.classList.toggle("is-still", isStill);
+
+modalRatio.textContent = isStill
+  ? "INSTAGRAM · REELS"
+  : `${w.ratio} · 24 FPS`;
+
+document.getElementById("modalSampleBadge").textContent =
+  isStill ? "CASE STUDY" : "SAMPLE CASE";
   modalTopLabel.textContent = `${w.catLabel} · ${w.year}`;
   modalCat.textContent = `${w.catLabel} · ${w.year}`;
   modalTitle.textContent = w.title;
@@ -488,23 +497,42 @@ const formSuccess = document.getElementById("formSuccess");
 const successSummary = document.getElementById("successSummary");
 const resetFormBtn = document.getElementById("resetFormBtn");
 
-contactForm.addEventListener("submit", (e) => {
+contactForm.addEventListener("submit", async (e) => {
   e.preventDefault();
+
   const name = document.getElementById("senderName").value.trim();
   const contact = document.getElementById("senderContact").value.trim();
   const msg = document.getElementById("senderMsg").value.trim();
 
   if (!name || !contact || !msg) {
-    formError.textContent = "이름/브랜드, 연락처, 스토리 브리프(*) 항목을 입력해 주세요.";
+    formError.textContent = "필수 항목을 입력해 주세요.";
     return;
   }
 
   formError.textContent = "";
-  const checkedTypes = [...contactForm.querySelectorAll('input[name="projectType"]:checked')].map((el) => el.value);
-  successSummary.textContent = checkedTypes.length ? `[${checkedTypes.join(" · ")}]` : "제작";
 
-  contactForm.hidden = true;
-  formSuccess.hidden = false;
+  try {
+    const response = await fetch("/", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      body: new URLSearchParams(new FormData(contactForm)).toString()
+    });
+
+    if (!response.ok) throw new Error();
+
+    const types = [...contactForm.querySelectorAll(
+      'input[name="projectType"]:checked'
+    )].map(el => el.value);
+
+    successSummary.textContent = types.join(" · ") || "제작";
+    contactForm.hidden = true;
+    formSuccess.hidden = false;
+
+  } catch {
+    formError.textContent = "전송에 실패했습니다. 다시 시도해 주세요.";
+  }
 });
 
 resetFormBtn.addEventListener("click", () => {
